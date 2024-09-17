@@ -30,6 +30,7 @@
 | :--------: | :------: | :-----: |
 |id|integer|primary key|
 |amount|number|not null|
+|date|date|not null|
 |name|text|not null|
 |description|text||
 |userId|integer|not null|
