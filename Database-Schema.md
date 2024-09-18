@@ -38,6 +38,13 @@
 - `userId` references `users` table
 - `budgetId` references `budgets` table
 
+## vendors
+| Column Name| Data Type| Details |
+| :--------: | :------: | :-----: |
+|id|integer|primary key|
+|vendorName|text|not null|
+|budgetName|text|not null|
+
 ## Template Budgets
 | Column Name| Data Type| Details |
 | :--------: | :------: | :-----: |
