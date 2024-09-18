@@ -44,6 +44,8 @@
 |id|integer|primary key|
 |vendorName|text|not null|
 |budgetName|text|not null|
+- `vendorName` references `transactions` table
+- `budgetName` references `budgets` table
 
 ## Template Budgets
 | Column Name| Data Type| Details |
