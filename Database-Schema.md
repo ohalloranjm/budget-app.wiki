@@ -38,7 +38,7 @@
 - `userId` references `users` table
 - `budgetId` references `budgets` table
 
-## vendors
+## Vendors
 | Column Name| Data Type| Details |
 | :--------: | :------: | :-----: |
 |id|integer|primary key|
