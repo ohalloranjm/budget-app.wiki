@@ -44,6 +44,8 @@
 |id|integer|primary key|
 |vendorName|text|not null|
 |budgetName|text|not null|
+|userId|integer|not null|
+- `userId` references `users` table
 - `vendorName` references `transactions` table
 - `budgetName` references `budgets` table
 
@@ -51,7 +53,7 @@
 | Column Name| Data Type| Details |
 | :--------: | :------: | :-----: |
 |id|integer|primary key|
-|budgetId|integer|not null|
+|budget_name|text|not null|
 |tempalteId|integer|not null|
 - `budgetId` references `budgets` table
 - `templateId` references `templates` table
