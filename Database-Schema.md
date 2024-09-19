@@ -10,7 +10,7 @@
 | :--------: | :------: | :-----: |
 | id | integer | primary key |
 | name | text | not null |
-| amount_per_month | number | not null|
+| amount_per_month | integer | not null|
 | start_date | date | not null|
 | end_date | date | |
 | userId | integer | not null|
@@ -29,7 +29,7 @@
 | Column Name| Data Type| Details |
 | :--------: | :------: | :-----: |
 |id|integer|primary key|
-|amount|number|not null|
+|amount|integer |not null|
 |date|date|not null|
 |name|text|not null|
 |description|text||
@@ -62,7 +62,7 @@
 |id|integer|primary key|
 |name|text|not null|
 |description|text||
-|cost|number|not null|
+|cost|integer |not null|
 |start_date|date|notnull|
 |end_date|date|not null|
 |icon|text||
@@ -73,8 +73,8 @@
 | Column Name| Data Type| Details |
 | :--------: | :------: | :-----: |
 |id|integer|primary key|
-|total_budgeted_amount|number|not null|
-|total_spent_amount|number|not null|
+|total_budgeted_amount|integer |not null|
+|total_spent_amount|integer |not null|
 |month| date| not null|
 |userId|integer|not null|
 - `userId` references `users` table
